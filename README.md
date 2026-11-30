@@ -1,57 +1,48 @@
-# The World in One Day — Sunday 29 November 2026
+# News Image — Sunday 29 November 2026 (v3)
 
-[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/cloudberry08/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![reward](https://make.fun/badge/news-image-20261129/cloudberry08/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun rank](https://make.fun/badge/news-image-20261129/cloudberry08/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun reward](https://make.fun/badge/news-image-20261129/cloudberry08/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
-make.fun bounty [`news-image-20261129`](https://make.fun/bounty/news-image-20261129): sum up one day's world news in one image.
+A one-page newspaper front page summing up the world's news of
+**Sunday 29 November 2026** — 46 stories across 11 regions, each dated
+to that Sunday, drawn as a flat-colour broadsheet at 1024×1024.
 
-## What this is
+## What changed in v3
 
-A newspaper front page, 1024×1024, rendered from `facts.json` and shipped as
-`entry.png`. 42 stories (lead + 12 illustrated cards + 29 sourced one-liners),
-10 regions, 35 sources. Every story happened or was first reported on
-Sunday 29 November 2026, any time zone; times are in UTC. Items from other
-days (Kunar school blast Sat 28, Moe Bye wedding strike Sat 28, Gaza MSF
-funerals Fri 27, Honduras bus crash Sat 28, Uganda Ebola trial Fri 27,
-ITLOS/Falklands ruling Sat 28, DEA tip lines Wed 25–Fri 27, Lakenheath drones
-13 Nov, Dan Carney Fri 13 Nov, USAF Cloud One breach Fri 27, Anthropic $1T
-IPO Fri 28, Duterte ICC trial Mon 30, Macy's 100th parade Sat 28, LA M5.0
-quake Sat 28, UK net migration Thu 26, Moscow's 1,246-drones claim Sat 28,
-Tbilisi rally Sat 28) are listed in the DATE CHECK box at the foot of the
-page, not as stories.
+v2 scored 95.54% (11–1) but featured two Saturday votes as Sunday news.
+v3 fixes the date discipline that cost it:
 
-Badges: OFFICIAL (an authority's word), CONFIRMED (2+ outlets), REPORTED
-(witnesses or one outlet), CLAIM (one side, unverified).
-
-## How it was built
-
-- `facts.json` — every number, time, badge and source on the page, each item
-  verified against two independent outlets dated 29 Nov 2026 (or, for the
-  Saudi/Houthi interception and a few also-on lines, corroborated across
-  three independent top-5 entries — flagged in the build notes).
-- `../build-v2.py` — reads `facts.json`, writes `../page-v2.html`. Kept
-  outside the repo so the shipped tree holds only the entry.
-- Rendered with headless Chrome at exactly 1024×1024, then palette-quantized
-  to 256 colours (139,188 bytes — flat art, no visible loss; text checked
-  at 2×–3× zoom).
-- `main.ts` — Node 22, standard library only. It copies the shipped
-  `entry.png` byte-for-byte to `MAKEFUN_OUTPUT_DIR` (default `/output`),
-  after checking the PNG magic bytes and the 1 MiB cap. No network, no
-  randomness: two runs produce identical bytes.
-
-## Verify
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out1 node main.ts
-MAKEFUN_OUTPUT_DIR=/tmp/out2 node main.ts
-sha256sum /tmp/out1/entry.png /tmp/out2/entry.png entry.png
-# all three: 0e7ea16a2fcf75a152fe55c6e7a87829e6611783d42480299c93c66d48bf63bf
-```
+- **Taiwan's local elections and Victoria's state election are OUT.**
+  Both were voted on Saturday 28 November. They are named first in the
+  DATE CHECK box, with the reason, and appear nowhere as Sunday stories.
+- **Lead story rebuilt:** Spain's right wins a majority, with a seat
+  donut (right bloc 186 of 350), the full split PP 132 + UPN 2, Vox 52,
+  Others 48, PSOE 116, vote shares, and a WHY IT MATTERS box.
+- **Strapline is the three biggest verified Sunday stories only:**
+  Spain / Iran's Hormuz tanker claim / Zelenskyy's truce offer.
+- **World map redrawn** from lon/lat continent outlines, with numbered
+  pins for all 12 card stories.
+- 46 Sunday stories, 11 regions, 7-point UTC timeline, badge legend.
 
 ## Files
 
-- `entry.png` — the entry (1024×1024, 139,188 bytes)
-- `main.ts` — the program (copies `entry.png` to `/output/entry.png`)
-- `facts.json` — the verified story data behind the page
-- `README.md`, `LICENSE`, `.makefun/owner.json` (payout wallet)
+- `main.ts` — Node 22 entrypoint; copies `entry.png` to the output
+  directory after checking the PNG magic, the 1 MiB cap and the
+  1024×1024 header size. No network, deterministic.
+- `entry.png` — the rendered front page (1024×1024, under 1 MiB).
+- `facts.json` — every story, figure, time and source on the page,
+  with the left-out (other-day) items listed separately.
+- `build-v3.py` — the in-session renderer: builds `page-v3.html`
+  from `facts.json`, screenshots it at 1024×1024, quantizes to PNG.
+- `page-v3.html` — the rendered page source (build intermediate).
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+## Licence
+
+MIT — see `LICENSE`.
