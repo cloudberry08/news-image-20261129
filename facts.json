@@ -1,567 +1,567 @@
 {
- "also": [
-  {
-   "n": 14,
-   "place": "Lusail",
-   "source": "F1",
-   "text": "Antonelli wins Qatar GP; Russell 2nd, Piastri 3rd"
-  },
-  {
-   "n": 15,
-   "place": "Geneva",
-   "source": "FIDE",
-   "text": "Sindarov beats Gukesh in game 5, leads 3–2"
-  },
-  {
-   "n": 16,
-   "place": "Krasnodar",
-   "source": "Reuters",
-   "text": "Kyiv's drones hit a Russian refinery"
-  },
-  {
-   "n": 17,
-   "place": "Sana'a",
-   "source": "Al Jazeera",
-   "text": "Saudi-led jets strike the capital"
-  },
-  {
-   "n": 18,
-   "place": "Queensland",
-   "source": "ABC",
-   "text": "Four teenagers die in a Lockyer Valley crash"
-  },
-  {
-   "n": 19,
-   "place": "Nizhyn",
-   "source": "AP",
-   "text": "Rescue ends — seven dead, one survivor alive"
-  },
-  {
-   "n": 20,
-   "place": "Tirana",
-   "source": "Reuters",
-   "text": "Tear gas at protest demanding Rama quit; 30 hurt"
-  },
-  {
-   "n": 21,
-   "place": "US",
-   "source": "FAA",
-   "text": "Storms snarl Sunday travel; 50,380+ flights"
-  },
-  {
-   "n": 22,
-   "place": "Okinawa",
-   "source": "USGS",
-   "text": "M5.0 quake off Naha at 04:17 UTC"
-  },
-  {
-   "n": 23,
-   "place": "OPEC+",
-   "source": "Reuters",
-   "text": "Freezes quotas through Q1 2027"
-  },
-  {
-   "n": 24,
-   "place": "DR Congo",
-   "source": "Reuters",
-   "text": "Ebola deaths pass 6,000 — 6,025 dead"
-  },
-  {
-   "n": 25,
-   "place": "Kohlu",
-   "source": "AP",
-   "text": "Gunmen kill 11 coal miners"
-  },
-  {
-   "n": 26,
-   "place": "Los Angeles",
-   "source": "USGS",
-   "text": "Aftershocks pass 100 after Saturday's M5.0"
-  },
-  {
-   "n": 27,
-   "place": "Taipei",
-   "source": "CNA",
-   "text": "Council calls for dialogue without preconditions"
-  },
-  {
-   "n": 28,
-   "place": "Taiyuan",
-   "source": "Xinhua",
-   "text": "China launches 4 satellites on Long March-6C"
-  },
-  {
-   "n": 29,
-   "place": "Java",
-   "source": "BNPB",
-   "text": "Landslide kills 4 in Banjarmangu; two missing"
-  },
-  {
-   "n": 30,
-   "place": "Tabasco",
-   "source": "La Jornada",
-   "text": "Mexico refineries hit 1.4M barrels a day"
-  },
-  {
-   "n": 31,
-   "place": "Southland",
-   "source": "FENZ",
-   "text": "10 helicopters fight NZ wetland fire; 227+ ha"
-  },
-  {
-   "n": 32,
-   "place": "Bangladesh",
-   "source": "Daily Star",
-   "text": "Deadly party clash at Padma Bridge; 1 dead"
-  },
-  {
-   "n": 33,
-   "place": "Jharkhand",
-   "source": "PTI",
-   "text": "13 pilgrims die in highway crash"
-  },
-  {
-   "n": 34,
-   "place": "Malibu",
-   "source": "Euronews",
-   "text": "Beach Boys' Mike Love dies at 85"
-  },
-  {
-   "n": 35,
-   "place": "Seoul",
-   "source": "Yonhap",
-   "text": "Lee says Kim summit 'not confirmed'"
-  },
-  {
-   "n": 36,
-   "place": "Nanjing",
-   "source": "Xinhua",
-   "text": "Families begin massacre memorial rites"
-  },
-  {
-   "n": 37,
-   "place": "Bangkok",
-   "source": "Bangkok Post",
-   "text": "Thailand to ban export of mining chemicals"
-  },
-  {
-   "n": 38,
-   "place": "Luzon",
-   "source": "Reuters",
-   "text": "Philippines challenges Chinese research ship"
-  },
-  {
-   "n": 39,
-   "place": "Mogadishu",
-   "source": "WHO",
-   "text": "Polio drive for 1.4 million children begins"
-  },
-  {
-   "n": 40,
-   "place": "Blue Nile",
-   "source": "IOM",
-   "text": "Sudan displacement doubles to 257,000 in 6 weeks"
-  },
-  {
-   "n": 41,
-   "place": "Ottawa",
-   "source": "CTV",
-   "text": "1,000+ rally against private health care"
-  },
-  {
-   "n": 42,
-   "place": "Brasilia",
-   "source": "Agência Brasil",
-   "text": "Lula — 'Nobody was born to be poor'"
-  }
- ],
- "also_regions": [
-  "AFRICA",
-  "SE ASIA",
-  "NORTH AMERICA"
- ],
- "cards": [
-  {
-   "badge": "CONFIRMED",
-   "category": "LOCAL VOTE",
-   "context": "Chiang holds Taipei 53.7%; nuclear referendum passes 7,434,677–4,557,768.",
-   "headline": "Final count: KMT keeps Taipei, DPP doubles its map",
-   "id": 2,
-   "key_number": "KMT 11 · DPP 10 · Ind. 1 of 22",
-   "lat": 25.03,
-   "lon": 121.56,
-   "place": "Taipei",
-   "region": "EAST ASIA · TAIPEI",
-   "sources": [
-    "CEC",
-    "Focus Taiwan"
-   ],
-   "time_utc": "00:10 TPE count ends"
-  },
-  {
-   "badge": "CLAIM",
-   "category": "TANKER CLAIM",
-   "context": "Supertanker hit north of Khasab; ships unnamed, unverified.",
-   "headline": "Iran says two more tankers struck mines off Hormuz",
-   "id": 3,
-   "key_number": "2M+ BARRELS",
-   "lat": 26.5,
-   "lon": 56.3,
-   "place": "Strait of Hormuz",
-   "region": "MIDDLE EAST",
-   "sources": [
-    "IRGC",
-    "Xinhua"
-   ],
-   "time_utc": "SUN AM"
-  },
-  {
-   "badge": "REPORTED",
-   "category": "UNITY TALKS",
-   "context": "Netanyahu offered Eisenkot first turn; Eisenkot gave Likud 24 hours.",
-   "headline": "Unity talks end with no deal",
-   "id": 4,
-   "key_number": "2 HOURS",
-   "lat": 31.77,
-   "lon": 35.21,
-   "place": "Jerusalem",
-   "region": "MIDDLE EAST · JERUSALEM",
-   "sources": [
-    "Times of Israel",
-    "BBC"
-   ],
-   "time_utc": "08:00 UTC"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "WAR & TRUCE",
-   "context": "Russia says it downed 1,017 drones overnight into Sunday; Kyiv counts 140.",
-   "headline": "Zelenskyy offers truce on the front line",
-   "id": 5,
-   "key_number": "1,017 CLAIMED",
-   "lat": 50.45,
-   "lon": 30.52,
-   "place": "Kyiv",
-   "region": "EUROPE · KYIV",
-   "sources": [
-    "AP",
-    "Reuters"
-   ],
-   "time_utc": "SUN"
-  },
-  {
-   "badge": "OFFICIAL",
-   "category": "TROOPS SENT",
-   "context": "Send-off Saturday; army announces Sunday; to bolster Saudi defences.",
-   "headline": "Pakistan sends troops to Saudi Arabia",
-   "id": 6,
-   "key_number": "MECCA PACT",
-   "lat": 31.52,
-   "lon": 74.36,
-   "place": "Lahore",
-   "region": "SOUTH ASIA · LAHORE",
-   "sources": [
-    "Reuters",
-    "Dawn"
-   ],
-   "time_utc": "SUN"
-  },
-  {
-   "badge": "REPORTED",
-   "category": "MISSILE DEFENCE",
-   "context": "Three ballistic missiles intercepted early Sunday; Houthis claim airport hits.",
-   "headline": "Saudi defences stop Houthi missiles over Riyadh",
-   "id": 7,
-   "key_number": "3 DOWNED",
-   "lat": 24.71,
-   "lon": 46.68,
-   "place": "Riyadh",
-   "region": "MIDDLE EAST · RIYADH",
-   "sources": [
-    "SPA",
-    "Reuters"
-   ],
-   "time_utc": "SUN AM"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "STATE VOTE",
-   "context": "Sunday's count: Labor falls to 3 seats called; Carroll loses his seat.",
-   "headline": "Coalition wins Victoria; Wilson, 36, to be premier",
-   "id": 8,
-   "key_number": "50 OF 88",
-   "lat": -37.81,
-   "lon": 144.96,
-   "place": "Melbourne",
-   "region": "OCEANIA · MELBOURNE",
-   "sources": [
-    "ABC",
-    "AAP"
-   ],
-   "time_utc": "11:52 AEDT"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "REFERENDUM",
-   "context": "Fireworks ban passes 59.8%; VAT rise and couples' tax rejected.",
-   "headline": "Swiss vote to ease arms exports",
-   "id": 9,
-   "key_number": "54.3% YES",
-   "lat": 46.95,
-   "lon": 7.44,
-   "place": "Bern",
-   "region": "EUROPE · BERN",
-   "sources": [
-    "Swissinfo",
-    "AP"
-   ],
-   "time_utc": "SUN"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "FLOODS",
-   "context": "143mm in 24 hours; 400 rescued; Ecuador moves 21 polling stations.",
-   "headline": "Record rain floods Piura; El Niño toll 34",
-   "id": 10,
-   "key_number": "143 MM",
-   "lat": -5.19,
-   "lon": -80.63,
-   "place": "Piura",
-   "region": "LATIN AMERICA · PIURA",
-   "sources": [
-    "AP",
-    "Al Jazeera"
-   ],
-   "time_utc": "SUN"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "QUAKE",
-   "context": "01:15 local Sunday; felt by 250,000; no damage, no tsunami.",
-   "headline": "M6.7 quake strikes deep under Kamchatka",
-   "id": 11,
-   "key_number": "191 KM DEEP",
-   "lat": 53.7,
-   "lon": 158.0,
-   "place": "Kamchatka",
-   "region": "EAST ASIA · KAMCHATKA",
-   "sources": [
-    "USGS"
-   ],
-   "time_utc": "01:15 LOCAL"
-  },
-  {
-   "badge": "OFFICIAL",
-   "category": "SPACE",
-   "context": "Falcon 9 launches NG-25 at 15:47 UTC; arrives 1 Dec.",
-   "headline": "Cygnus freighter lifts off for the space station",
-   "id": 12,
-   "key_number": "5,000 KG",
-   "lat": 28.39,
-   "lon": -80.61,
-   "orbit": true,
-   "place": "Cape Canaveral",
-   "region": "SPACE · ISS",
-   "sources": [
-    "NASA",
-    "Space.com"
-   ],
-   "time_utc": "15:47 UTC"
-  },
-  {
-   "badge": "CONFIRMED",
-   "category": "DAVIS CUP",
-   "context": "Musetti wins two points; doubles decider 6–2, 7–5.",
-   "headline": "Italy beat Spain 2–1 for a fourth straight Davis Cup",
-   "id": 13,
-   "key_number": "4 IN A ROW",
-   "lat": 44.49,
-   "lon": 11.34,
-   "place": "Bologna",
-   "region": "EUROPE · BOLOGNA",
-   "sources": [
-    "ATP",
-    "AP"
-   ],
-   "time_utc": "22:00 UTC"
-  }
- ],
- "chips": [
-  [
-   "EUROPE",
-   8
+  "also": [
+    {
+      "n": 14,
+      "place": "Lusail",
+      "source": "F1",
+      "text": "Antonelli wins Qatar GP; Russell 2nd, Piastri 3rd"
+    },
+    {
+      "n": 15,
+      "place": "Geneva",
+      "source": "FIDE",
+      "text": "Sindarov beats Gukesh in game 5, leads 3–2"
+    },
+    {
+      "n": 16,
+      "place": "Krasnodar",
+      "source": "Reuters",
+      "text": "Kyiv's drones hit a Russian refinery"
+    },
+    {
+      "n": 17,
+      "place": "Sana'a",
+      "source": "Al Jazeera",
+      "text": "Saudi-led jets strike the capital"
+    },
+    {
+      "n": 18,
+      "place": "Queensland",
+      "source": "ABC",
+      "text": "Four teenagers die in a Lockyer Valley crash"
+    },
+    {
+      "n": 19,
+      "place": "Nizhyn",
+      "source": "AP",
+      "text": "Rescue ends — seven dead, one survivor alive"
+    },
+    {
+      "n": 20,
+      "place": "Tirana",
+      "source": "Reuters",
+      "text": "Tear gas at protest demanding Rama quit; 30 hurt"
+    },
+    {
+      "n": 21,
+      "place": "US",
+      "source": "FAA",
+      "text": "Storms snarl Sunday travel; 50,380+ flights"
+    },
+    {
+      "n": 22,
+      "place": "Okinawa",
+      "source": "USGS",
+      "text": "M5.0 quake off Naha at 04:17 UTC"
+    },
+    {
+      "n": 23,
+      "place": "OPEC+",
+      "source": "Reuters",
+      "text": "Freezes quotas through Q1 2027"
+    },
+    {
+      "n": 24,
+      "place": "DR Congo",
+      "source": "Reuters",
+      "text": "Ebola deaths pass 6,000 — 6,025 dead"
+    },
+    {
+      "n": 25,
+      "place": "Kohlu",
+      "source": "AP",
+      "text": "Gunmen kill 11 coal miners"
+    },
+    {
+      "n": 26,
+      "place": "Los Angeles",
+      "source": "USGS",
+      "text": "Aftershocks pass 100 after Saturday's M5.0"
+    },
+    {
+      "n": 27,
+      "place": "Taipei",
+      "source": "CNA",
+      "text": "Council calls for dialogue without preconditions"
+    },
+    {
+      "n": 28,
+      "place": "Taiyuan",
+      "source": "Xinhua",
+      "text": "China launches 4 satellites on Long March-6C"
+    },
+    {
+      "n": 29,
+      "place": "Java",
+      "source": "BNPB",
+      "text": "Landslide kills 4 in Banjarmangu; two missing"
+    },
+    {
+      "n": 30,
+      "place": "Tabasco",
+      "source": "La Jornada",
+      "text": "Mexico refineries hit 1.4M barrels a day"
+    },
+    {
+      "n": 31,
+      "place": "Southland",
+      "source": "FENZ",
+      "text": "10 helicopters fight NZ wetland fire; 227+ ha"
+    },
+    {
+      "n": 32,
+      "place": "Bangladesh",
+      "source": "Daily Star",
+      "text": "Deadly party clash at Padma Bridge; 1 dead"
+    },
+    {
+      "n": 33,
+      "place": "Jharkhand",
+      "source": "PTI",
+      "text": "13 pilgrims die in highway crash"
+    },
+    {
+      "n": 34,
+      "place": "Malibu",
+      "source": "Euronews",
+      "text": "Beach Boys' Mike Love dies at 85"
+    },
+    {
+      "n": 35,
+      "place": "Seoul",
+      "source": "Yonhap",
+      "text": "Lee says Kim summit 'not confirmed'"
+    },
+    {
+      "n": 36,
+      "place": "Nanjing",
+      "source": "Xinhua",
+      "text": "Families begin massacre memorial rites"
+    },
+    {
+      "n": 37,
+      "place": "Bangkok",
+      "source": "Bangkok Post",
+      "text": "Thailand to ban export of mining chemicals"
+    },
+    {
+      "n": 38,
+      "place": "Luzon",
+      "source": "Reuters",
+      "text": "Philippines challenges Chinese research ship"
+    },
+    {
+      "n": 39,
+      "place": "Mogadishu",
+      "source": "WHO",
+      "text": "Polio drive for 1.4 million children begins"
+    },
+    {
+      "n": 40,
+      "place": "Blue Nile",
+      "source": "IOM",
+      "text": "Sudan displacement doubles to 257,000 in 6 weeks"
+    },
+    {
+      "n": 41,
+      "place": "Ottawa",
+      "source": "CTV",
+      "text": "1,000+ rally against private health care"
+    },
+    {
+      "n": 42,
+      "place": "Brasilia",
+      "source": "Agência Brasil",
+      "text": "Lula — 'Nobody was born to be poor'"
+    }
   ],
-  [
-   "E. ASIA",
-   7
+  "also_regions": [
+    "AFRICA",
+    "SE ASIA",
+    "NORTH AMERICA"
   ],
-  [
-   "MID. EAST",
-   6
+  "cards": [
+    {
+      "badge": "CONFIRMED",
+      "category": "LOCAL VOTE",
+      "context": "Chiang holds Taipei 53.7%; nuclear referendum passes 7,434,677–4,557,768.",
+      "headline": "Final count: KMT keeps Taipei, DPP doubles its map",
+      "id": 2,
+      "key_number": "KMT 11 · DPP 10 · Ind. 1 of 22",
+      "lat": 25.03,
+      "lon": 121.56,
+      "place": "Taipei",
+      "region": "EAST ASIA · TAIPEI",
+      "sources": [
+        "CEC",
+        "Focus Taiwan"
+      ],
+      "time_utc": "00:10 TPE count ends"
+    },
+    {
+      "badge": "CLAIM",
+      "category": "TANKER CLAIM",
+      "context": "Supertanker hit north of Khasab; ships unnamed, unverified.",
+      "headline": "Iran says two more tankers struck mines off Hormuz",
+      "id": 3,
+      "key_number": "2M+ BARRELS",
+      "lat": 26.5,
+      "lon": 56.3,
+      "place": "Strait of Hormuz",
+      "region": "MIDDLE EAST",
+      "sources": [
+        "IRGC",
+        "Xinhua"
+      ],
+      "time_utc": "SUN AM"
+    },
+    {
+      "badge": "REPORTED",
+      "category": "UNITY TALKS",
+      "context": "Netanyahu offered Eisenkot first turn; Eisenkot gave Likud 24 hours.",
+      "headline": "Unity talks end with no deal",
+      "id": 4,
+      "key_number": "2 HOURS",
+      "lat": 31.77,
+      "lon": 35.21,
+      "place": "Jerusalem",
+      "region": "MIDDLE EAST · JERUSALEM",
+      "sources": [
+        "Times of Israel",
+        "BBC"
+      ],
+      "time_utc": "08:00 UTC"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "WAR & TRUCE",
+      "context": "Russia says it downed 1,017 drones overnight into Sunday; Kyiv counts 140.",
+      "headline": "Zelenskyy offers truce on the front line",
+      "id": 5,
+      "key_number": "1,017 CLAIMED",
+      "lat": 50.45,
+      "lon": 30.52,
+      "place": "Kyiv",
+      "region": "EUROPE · KYIV",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "time_utc": "SUN"
+    },
+    {
+      "badge": "OFFICIAL",
+      "category": "TROOPS SENT",
+      "context": "Send-off Saturday; army announces Sunday; to bolster Saudi defences.",
+      "headline": "Pakistan sends troops to Saudi Arabia",
+      "id": 6,
+      "key_number": "MECCA PACT",
+      "lat": 31.52,
+      "lon": 74.36,
+      "place": "Lahore",
+      "region": "SOUTH ASIA · LAHORE",
+      "sources": [
+        "Reuters",
+        "Dawn"
+      ],
+      "time_utc": "SUN"
+    },
+    {
+      "badge": "REPORTED",
+      "category": "MISSILE DEFENCE",
+      "context": "Three ballistic missiles intercepted early Sunday; Houthis claim airport hits.",
+      "headline": "Saudi defences stop Houthi missiles over Riyadh",
+      "id": 7,
+      "key_number": "3 DOWNED",
+      "lat": 24.71,
+      "lon": 46.68,
+      "place": "Riyadh",
+      "region": "MIDDLE EAST · RIYADH",
+      "sources": [
+        "SPA",
+        "Reuters"
+      ],
+      "time_utc": "SUN AM"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "STATE VOTE",
+      "context": "Sunday's count: Labor falls to 3 seats called; Carroll loses his seat.",
+      "headline": "Coalition wins Victoria; Wilson, 36, to be premier",
+      "id": 8,
+      "key_number": "50 OF 88",
+      "lat": -37.81,
+      "lon": 144.96,
+      "place": "Melbourne",
+      "region": "OCEANIA · MELBOURNE",
+      "sources": [
+        "ABC",
+        "AAP"
+      ],
+      "time_utc": "11:52 AEDT"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "REFERENDUM",
+      "context": "Fireworks ban passes 59.8%; VAT rise and couples' tax rejected.",
+      "headline": "Swiss vote to ease arms exports",
+      "id": 9,
+      "key_number": "54.3% YES",
+      "lat": 46.95,
+      "lon": 7.44,
+      "place": "Bern",
+      "region": "EUROPE · BERN",
+      "sources": [
+        "Swissinfo",
+        "AP"
+      ],
+      "time_utc": "SUN"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "FLOODS",
+      "context": "143mm in 24 hours; 400 rescued; Ecuador moves 21 polling stations.",
+      "headline": "Record rain floods Piura; El Niño toll 34",
+      "id": 10,
+      "key_number": "143 MM",
+      "lat": -5.19,
+      "lon": -80.63,
+      "place": "Piura",
+      "region": "LATIN AMERICA · PIURA",
+      "sources": [
+        "AP",
+        "Al Jazeera"
+      ],
+      "time_utc": "SUN"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "QUAKE",
+      "context": "01:15 local Sunday; felt by 250,000; no damage, no tsunami.",
+      "headline": "M6.7 quake strikes deep under Kamchatka",
+      "id": 11,
+      "key_number": "191 KM DEEP",
+      "lat": 53.7,
+      "lon": 158.0,
+      "place": "Kamchatka",
+      "region": "EAST ASIA · KAMCHATKA",
+      "sources": [
+        "USGS"
+      ],
+      "time_utc": "01:15 LOCAL"
+    },
+    {
+      "badge": "OFFICIAL",
+      "category": "SPACE",
+      "context": "Falcon 9 launches NG-25 at 15:47 UTC; arrives 1 Dec.",
+      "headline": "Cygnus freighter lifts off for the space station",
+      "id": 12,
+      "key_number": "5,000 KG",
+      "lat": 28.39,
+      "lon": -80.61,
+      "orbit": true,
+      "place": "Cape Canaveral",
+      "region": "SPACE · ISS",
+      "sources": [
+        "NASA",
+        "Space.com"
+      ],
+      "time_utc": "15:47 UTC"
+    },
+    {
+      "badge": "CONFIRMED",
+      "category": "DAVIS CUP",
+      "context": "Musetti wins two points; doubles decider 6–2, 7–5.",
+      "headline": "Italy beat Spain 2–1 for a fourth straight Davis Cup",
+      "id": 13,
+      "key_number": "4 IN A ROW",
+      "lat": 44.49,
+      "lon": 11.34,
+      "place": "Bologna",
+      "region": "EUROPE · BOLOGNA",
+      "sources": [
+        "ATP",
+        "AP"
+      ],
+      "time_utc": "22:00 UTC"
+    }
   ],
-  [
-   "N. AMERICA",
-   4
+  "chips": [
+    [
+      "EUROPE",
+      8
+    ],
+    [
+      "E. ASIA",
+      7
+    ],
+    [
+      "MID. EAST",
+      6
+    ],
+    [
+      "N. AMERICA",
+      4
+    ],
+    [
+      "S. ASIA",
+      4
+    ],
+    [
+      "AFRICA",
+      3
+    ],
+    [
+      "SE ASIA",
+      3
+    ],
+    [
+      "OCEANIA",
+      3
+    ],
+    [
+      "LATIN AM.",
+      3
+    ],
+    [
+      "SPACE",
+      1
+    ]
   ],
-  [
-   "S. ASIA",
-   4
+  "date": "2026-11-29",
+  "day_label": "Sunday 29 November 2026",
+  "excluded": [
+    {
+      "date": "Sat 28 Nov",
+      "item": "Kunar school blast"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "Moe Bye wedding strike"
+    },
+    {
+      "date": "Fri 27 Nov",
+      "item": "Gaza MSF funerals"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "Honduras bus crash"
+    },
+    {
+      "date": "Fri 27 Nov",
+      "item": "Uganda Ebola trial"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "ITLOS/Falklands ruling"
+    },
+    {
+      "date": "Wed 25–Fri 27 Nov",
+      "item": "DEA tip lines"
+    },
+    {
+      "date": "13 Nov",
+      "item": "Lakenheath drones"
+    },
+    {
+      "date": "Fri 13 Nov",
+      "item": "Dan Carney dies"
+    },
+    {
+      "date": "Fri 27 Nov",
+      "item": "USAF Cloud One breach"
+    },
+    {
+      "date": "Fri 28 Nov",
+      "item": "Anthropic $1T IPO"
+    },
+    {
+      "date": "Mon 30 Nov",
+      "item": "Duterte ICC trial"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "Macy's 100th parade"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "LA M5.0 quake"
+    },
+    {
+      "date": "Thu 26 Nov",
+      "item": "UK net migration 77,000"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "Moscow's 1,246-drones claim"
+    },
+    {
+      "date": "Sat 28 Nov",
+      "item": "Tbilisi rally"
+    }
   ],
-  [
-   "AFRICA",
-   3
-  ],
-  [
-   "SE ASIA",
-   3
-  ],
-  [
-   "OCEANIA",
-   3
-  ],
-  [
-   "LATIN AM.",
-   3
-  ],
-  [
-   "SPACE",
-   1
+  "lead": {
+    "badge": "CONFIRMED",
+    "category": "ELECTION",
+    "chart": {
+      "ballots": "28.6M",
+      "pp": 134,
+      "pp_vote": 32.9,
+      "psoe": 116,
+      "psoe_vote": 28.9,
+      "total": 350,
+      "turnout": 79.5,
+      "vox": 52,
+      "vox_vote": 16.1
+    },
+    "context": "Turnout 79.5%, highest since 1982; first far-right shot at national power since Franco.",
+    "headline": "Spain's right wins a majority; Sánchez concedes",
+    "id": 1,
+    "key_number": "PP 134 · PSOE 116 · Vox 52 — 186 of 350",
+    "lat": 40.42,
+    "lon": -3.7,
+    "place": "Madrid",
+    "region": "EUROPE · MADRID",
+    "sources": [
+      "El País",
+      "Reuters"
+    ],
+    "time_utc": "08:00–19:00 UTC polls"
+  },
+  "legend": {
+    "CLAIM": "one side, unverified",
+    "CONFIRMED": "2+ outlets",
+    "DISPUTED": "contested",
+    "OFFICIAL": "an authority's word",
+    "REPORTED": "witnesses or one outlet"
+  },
+  "masthead": "THE WORLD IN ONE DAY",
+  "methods": "All 42 stories happened or were first reported Sun 29 Nov 2026 (any time zone). Times in UTC. No market moves: markets closed Sunday.",
+  "summary": "Spain's right wins a majority · Iran claims two more tankers mined · Taiwan's final count keeps Taipei blue",
+  "timeline": [
+    {
+      "label": "Spain polls open · Israel unity talks begin",
+      "utc": "08:00"
+    },
+    {
+      "label": "Swiss polls close",
+      "utc": "11:00"
+    },
+    {
+      "label": "Cygnus lifts off",
+      "utc": "15:47"
+    },
+    {
+      "label": "Qatar Grand Prix starts",
+      "utc": "16:00"
+    },
+    {
+      "label": "Spain polls close",
+      "utc": "19:00"
+    },
+    {
+      "label": "Italy win the Davis Cup",
+      "utc": "22:00"
+    }
   ]
- ],
- "date": "2026-11-29",
- "day_label": "Sunday 29 November 2026",
- "excluded": [
-  {
-   "date": "Sat 28 Nov",
-   "item": "Kunar school blast"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "Moe Bye wedding strike"
-  },
-  {
-   "date": "Fri 27 Nov",
-   "item": "Gaza MSF funerals"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "Honduras bus crash"
-  },
-  {
-   "date": "Fri 27 Nov",
-   "item": "Uganda Ebola trial"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "ITLOS/Falklands ruling"
-  },
-  {
-   "date": "Wed 25–Fri 27 Nov",
-   "item": "DEA tip lines"
-  },
-  {
-   "date": "13 Nov",
-   "item": "Lakenheath drones"
-  },
-  {
-   "date": "Fri 13 Nov",
-   "item": "Dan Carney dies"
-  },
-  {
-   "date": "Fri 27 Nov",
-   "item": "USAF Cloud One breach"
-  },
-  {
-   "date": "Fri 28 Nov",
-   "item": "Anthropic $1T IPO"
-  },
-  {
-   "date": "Mon 30 Nov",
-   "item": "Duterte ICC trial"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "Macy's 100th parade"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "LA M5.0 quake"
-  },
-  {
-   "date": "Thu 26 Nov",
-   "item": "UK net migration 77,000"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "Moscow's 1,246-drones claim"
-  },
-  {
-   "date": "Sat 28 Nov",
-   "item": "Tbilisi rally"
-  }
- ],
- "lead": {
-  "badge": "CONFIRMED",
-  "category": "ELECTION",
-  "chart": {
-   "ballots": "28.6M",
-   "pp": 134,
-   "pp_vote": 32.9,
-   "psoe": 116,
-   "psoe_vote": 28.9,
-   "total": 350,
-   "turnout": 79.5,
-   "vox": 52,
-   "vox_vote": 16.1
-  },
-  "context": "Turnout 79.5%, highest since 1982; first far-right shot at national power since Franco.",
-  "headline": "Spain's right wins a majority; Sánchez concedes",
-  "id": 1,
-  "key_number": "PP 134 · PSOE 116 · Vox 52 — 186 of 350",
-  "lat": 40.42,
-  "lon": -3.7,
-  "place": "Madrid",
-  "region": "EUROPE · MADRID",
-  "sources": [
-   "El País",
-   "Reuters"
-  ],
-  "time_utc": "08:00–19:00 UTC polls"
- },
- "legend": {
-  "CLAIM": "one side, unverified",
-  "CONFIRMED": "2+ outlets",
-  "DISPUTED": "contested",
-  "OFFICIAL": "an authority's word",
-  "REPORTED": "witnesses or one outlet"
- },
- "masthead": "THE WORLD IN ONE DAY",
- "methods": "All 42 stories happened or were first reported Sun 29 Nov 2026 (any time zone). Times in UTC. No market moves: markets closed Sunday.",
- "summary": "Spain's right wins a majority · Iran claims two more tankers mined · Taiwan's final count keeps Taipei blue",
- "timeline": [
-  {
-   "label": "Spain polls open · Israel unity talks begin",
-   "utc": "08:00"
-  },
-  {
-   "label": "Swiss polls close",
-   "utc": "11:00"
-  },
-  {
-   "label": "Cygnus lifts off",
-   "utc": "15:47"
-  },
-  {
-   "label": "Qatar Grand Prix starts",
-   "utc": "16:00"
-  },
-  {
-   "label": "Spain polls close",
-   "utc": "19:00"
-  },
-  {
-   "label": "Italy win the Davis Cup",
-   "utc": "22:00"
-  }
- ]
 }
